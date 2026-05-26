@@ -1,0 +1,9 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="starFill" x1="14" y1="2" x2="14" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFEF8"/>
+      <stop offset="1" stop-color="#F0B429"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 3.2L16.98 9.72L24.1 10.58L18.88 15.42L20.36 22.48L14 19.04L7.64 22.48L9.12 15.42L3.9 10.58L11.02 9.72L14 3.2Z" fill="url(#starFill)" stroke="#C4941A" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
